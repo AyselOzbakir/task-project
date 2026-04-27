@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    {
+      "title": "odev ",
+      "description": "matematik",
+      "completed": true,
+      "id": "89ae"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
